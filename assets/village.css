@@ -1,0 +1,174 @@
+/* The home page as a paper village: a three.js pop-up diorama (assets/village/scene.js) that fills the screen; the
+   page's words are printed on paper in it. Every rule is scoped to html[data-view="village"] (set by assets/view.js),
+   so the static page (assets/home.css) is what shows on phones, by choice, without JavaScript or without WebGL. */
+
+:root {
+  --paper: #f8eedb;
+  --paper-edge: #e2cfae;
+  --ink: #3a2216;
+  --ink-soft: #6b4a36;
+  --plum: #6e4a8a;
+  --pillow: #d9692e;
+  --gold: #f2c14e;
+  --meadow: #c3bb9c;
+  --lilac-shadow: rgba(58, 40, 92, 0.32);
+}
+
+[data-view="village"], [data-view="village"] body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: radial-gradient(120% 80% at 50% 30%, #d6cdb0 0%, var(--meadow) 55%, #a9a689 100%) fixed;
+}
+
+/* the scene's canvas, appended to <body> by the harness */
+[data-view="village"] body > canvas {
+  position: fixed !important;
+  inset: 0;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 0;
+  touch-action: none;
+  cursor: grab;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+}
+[data-view="village"].village-ready body > canvas { opacity: 1; }
+[data-view="village"].village-dragging body > canvas { cursor: grabbing !important; }
+
+/* ---------- nav: paper pills over the village ---------- */
+[data-view="village"] body .nav {
+  position: fixed;
+  background: none;
+  box-shadow: none;
+  border: 0;
+  pointer-events: none;
+}
+[data-view="village"] body .nav > * { pointer-events: auto; }
+[data-view="village"] body .wordmark,
+[data-view="village"] body .nav nav {
+  background: var(--paper);
+  border-radius: 999px;
+  padding: 0.35rem 1rem 0.35rem 0.5rem;
+  box-shadow: 0 1px 0 var(--paper-edge), 0 6px 14px -6px var(--lilac-shadow);
+}
+[data-view="village"] body .nav nav { padding: 0.35rem 1.2rem; gap: 1.2rem; }
+[data-view="village"] body .wordmark { color: var(--ink); }
+[data-view="village"] body .nav nav a { color: var(--ink-soft); }
+[data-view="village"] body .nav nav a:hover { color: var(--pillow); }
+
+/* ---------- the page's own content: printed in the village, kept here for screen readers and keyboards ----------
+   Visually hidden; a section shows as a paper panel again while one of its links has keyboard focus. */
+[data-view="village"] body main > section,
+[data-view="village"] body .footer,
+[data-view="village"] body .quick-menu {
+  position: fixed !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+  opacity: 1 !important;
+  transform: none !important;
+}
+[data-view="village"] body main > section:focus-within,
+[data-view="village"] body .footer:focus-within {
+  left: 1rem; right: 1rem; bottom: 1rem; top: auto;
+  width: auto; height: auto; max-width: 34rem; max-height: 70vh;
+  margin: 0 auto; padding: 1.5rem;
+  overflow: auto; clip-path: none; white-space: normal;
+  z-index: 20;
+  background: var(--paper);
+  border-radius: 18px;
+  box-shadow: 0 1px 0 var(--paper-edge), 0 22px 34px -18px var(--lilac-shadow);
+}
+
+.village-hint {
+  position: fixed;
+  left: 50%; bottom: 1.4rem;
+  z-index: 5;
+  margin: 0;
+  padding: 0.45rem 1.1rem;
+  transform: translate(-50%, 8px);
+  background: var(--paper);
+  border-radius: 999px;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  box-shadow: 0 1px 0 var(--paper-edge), 0 8px 16px -8px var(--lilac-shadow);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.village-hint.is-shown { opacity: 1; transform: translate(-50%, 0); }
+.village-hint[hidden] { display: none; }
+
+[data-view="village"] body .nav nav a[aria-current] { color: var(--pillow); }
+
+/* zoomed into a sign: a paper button flies back up (Esc, a drag or a click on the meadow do too) */
+.village-back {
+  position: fixed;
+  left: 50%; bottom: 1.4rem;
+  z-index: 6;
+  padding: 0.55rem 1.3rem;
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  box-shadow: 0 1px 0 var(--paper-edge), 0 8px 16px -8px var(--lilac-shadow);
+  animation: back-in 0.4s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+.village-back:hover { color: var(--pillow); }
+.village-back[hidden] { display: none; }
+@keyframes back-in { from { transform: translate(-50%, 120%); } }
+@media (prefers-reduced-motion: reduce) { .village-back { animation: none; } }
+
+/* ---------- the loading card: up while the village builds ---------- */
+.village-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(120% 80% at 50% 40%, #d6cdb0 0%, var(--meadow) 60%, #a9a689 100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.7s ease;
+}
+.village-loading .village-loader { opacity: 1; pointer-events: auto; }
+.village-loader[hidden] { display: none; }
+.village-loader .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 1.6rem 2.4rem 1.4rem;
+  background: var(--paper);
+  border-radius: 22px;
+  box-shadow: 0 1px 0 var(--paper-edge), 0 22px 34px -18px var(--lilac-shadow), 0 4px 8px -3px rgba(58, 34, 22, 0.28);
+}
+.village-loader img { width: 96px; height: auto; animation: loader-bob 1.6s ease-in-out infinite; }
+.village-loader p { margin: 0; color: var(--ink-soft); font-weight: 700; letter-spacing: 0.06em; font-size: 0.95rem; }
+.village-loader .dots { display: flex; gap: 0.45rem; }
+.village-loader .dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--pillow); animation: loader-dot 1.1s ease-in-out infinite; }
+.village-loader .dots i:nth-child(2) { background: var(--gold); animation-delay: 0.15s; }
+.village-loader .dots i:nth-child(3) { background: var(--plum); animation-delay: 0.3s; }
+/* transform-only animations keep running on the compositor while the build holds the page's thread */
+@keyframes loader-bob { 50% { transform: translateY(-6px) rotate(-4deg); } }
+@keyframes loader-dot { 0%, 60%, 100% { transform: translateY(0); } 30% { transform: translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) { .village-loader img, .village-loader .dots i { animation: none; } }
+
+/* a phone: the back button keeps clear of the view switch at the bottom left */
+@media (max-width: 640px) {
+  .village-back { left: auto; right: 1rem; transform: none; animation: none; }
+  .village-hint { left: auto; right: 1rem; transform: none; max-width: calc(100vw - 10rem); text-align: center; }
+  .village-hint.is-shown { transform: none; }
+}

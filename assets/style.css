@@ -481,3 +481,27 @@ body:lang(ko) {
   .sky::before,
   .scroll-cue { animation: none; }
 }
+
+/* home page: the switch between the paper village and the static page (assets/view.js) */
+.view-switch {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 40;
+  padding: 0.45rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+  background: rgba(20, 13, 30, 0.72);
+  color: #fff8ec;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+.view-switch:hover { background: rgba(20, 13, 30, 0.9); }
+.view-switch[hidden] { display: none; }
+[data-view="village"] .view-switch { background: #f8eedb; color: #3a2216; border-color: #e2cfae; box-shadow: 0 6px 14px -6px rgba(58, 40, 92, 0.32); }
+[data-view="village"] .view-switch:hover { color: #d9692e; }

@@ -5,16 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dreamillow</title>
 <meta name="description" content="드리밀로우는 상상력에 한계가 없고 누구나 환영받는 캐주얼 게임을 만드는 독립 게임 스튜디오입니다.">
-<meta name="theme-color" content="#140d1e">
+<meta name="theme-color" content="#fbf7f0">
 <link rel="icon" href="/assets/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/dreamillow.png">
 <link rel="preload" href="/assets/fonts/quicksand-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/village.css" id="village-css">
+<script src="/assets/view.js"></script>
 <link rel="alternate" hreflang="en" href="https://dreamillow.github.io/">
 <link rel="alternate" hreflang="ko" href="https://dreamillow.github.io/ko/">
 <link rel="alternate" hreflang="x-default" href="https://dreamillow.github.io/">
 </head>
-<body>
+<body class="home village">
 
 <header class="nav">
   <a class="wordmark" href="/ko/index.html">
@@ -23,66 +26,159 @@
   </a>
   <nav aria-label="주요 메뉴">
     <a href="#about">소개</a>
+    <a href="#games">게임</a>
     <a href="#contact">문의</a>
     <a href="/index.html" hreflang="en" lang="en">English</a>
   </nav>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="sky" aria-hidden="true"></div>
-
-    <div class="dunes" aria-hidden="true">
-      <div class="dune dune-far" data-speed="0.10">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
-          <path d="M0,168 C220,104 470,198 716,166 C962,134 1206,64 1440,118 L1440,320 L0,320 Z"/>
-        </svg>
-      </div>
-      <div class="dune dune-mid" data-speed="0.20">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
-          <path d="M0,224 C186,172 424,252 664,222 C904,192 1148,142 1440,192 L1440,320 L0,320 Z"/>
-        </svg>
-      </div>
-      <div class="dune dune-near" data-speed="0.34">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
-          <path d="M0,272 C204,242 402,292 702,266 C1002,240 1222,276 1440,252 L1440,320 L0,320 Z"/>
-        </svg>
-      </div>
+  <section class="hero" id="top">
+    <div class="carousel" aria-roledescription="carousel" aria-label="대표 게임">
+      <ul class="slides">
+      <li class="slide" id="slide-paperhero">
+        <img class="slide-bg" src="/assets/games/store/paperhero-1.webp" alt="" width="222" height="480">
+        <div class="slide-shots"><img src="/assets/games/store/paperhero-1.webp" alt="" width="222" height="480"><img src="/assets/games/store/paperhero-2.webp" alt="" width="222" height="480"><img src="/assets/games/store/paperhero-3.webp" alt="" width="222" height="480"><img src="/assets/games/store/paperhero-4.webp" alt="" width="222" height="480"></div>
+        <p class="slide-caption"><img src="/assets/games/store/paperhero-icon.png" alt="" width="48" height="48"><span>Paper Hero: Idle RPG</span></p>
+      </li>
+      <li class="slide" id="slide-bigtopsmash">
+        <img class="slide-bg" src="/assets/games/store/bigtopsmash-1.webp" alt="" width="222" height="480" loading="lazy">
+        <div class="slide-shots"><img src="/assets/games/store/bigtopsmash-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-3.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-4.webp" alt="" width="222" height="480" loading="lazy"></div>
+        <p class="slide-caption"><img src="/assets/games/store/bigtopsmash-icon.png" alt="" width="48" height="48"><span>Big Top Smash</span></p>
+      </li>
+      <li class="slide" id="slide-blockaway">
+        <img class="slide-bg" src="/assets/games/store/blockaway-1.webp" alt="" width="222" height="480" loading="lazy">
+        <div class="slide-shots"><img src="/assets/games/store/blockaway-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-3.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-4.webp" alt="" width="222" height="480" loading="lazy"></div>
+        <p class="slide-caption"><img src="/assets/games/store/blockaway-icon.png" alt="" width="48" height="48"><span>Block Away: Collect &amp; Match</span></p>
+      </li>
+      <li class="slide" id="slide-mahjongtile">
+        <img class="slide-bg" src="/assets/games/store/mahjongtile-1.webp" alt="" width="222" height="480" loading="lazy">
+        <div class="slide-shots"><img src="/assets/games/store/mahjongtile-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-3.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-4.webp" alt="" width="222" height="480" loading="lazy"></div>
+        <p class="slide-caption"><img src="/assets/games/store/mahjongtile-icon.png" alt="" width="48" height="48"><span>Mahjong Tile: Triple Match</span></p>
+      </li>
+      <li class="slide" id="slide-mahjongk">
+        <img class="slide-bg" src="/assets/games/store/mahjongk-1.webp" alt="" width="222" height="480" loading="lazy">
+        <div class="slide-shots"><img src="/assets/games/store/mahjongk-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-3.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-4.webp" alt="" width="222" height="480" loading="lazy"></div>
+        <p class="slide-caption"><img src="/assets/games/store/mahjongk-icon.png" alt="" width="48" height="48"><span>Mahjong - K</span></p>
+      </li>
+      </ul>
+      <button type="button" class="carousel-arrow prev" aria-label="이전"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="carousel-arrow next" aria-label="다음"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="dots"><button type="button" class="dot" aria-label="Paper Hero: Idle RPG 보기" data-index="0"></button><button type="button" class="dot" aria-label="Big Top Smash 보기" data-index="1"></button><button type="button" class="dot" aria-label="Block Away: Collect &amp; Match 보기" data-index="2"></button><button type="button" class="dot" aria-label="Mahjong Tile: Triple Match 보기" data-index="3"></button><button type="button" class="dot" aria-label="Mahjong - K 보기" data-index="4"></button></div>
     </div>
-
+    <p class="store-badges hero-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/developer/id1828853316"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/dev?id=8315990419131037294"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
     <div class="hero-inner">
-      <h1><img class="hero-logo" src="/assets/dreamillow.png" alt="Dreamillow" width="512" height="512"></h1>
       <p class="tagline">독립 게임 스튜디오</p>
+      <h1>꿈처럼 즐거운 게임</h1>
+      <p class="hero-intro">드리밀로우는 상상력에 한계가 없고 누구나 환영받는 캐주얼 게임을 만드는 독립 게임 스튜디오입니다.</p>
     </div>
-
-    <a class="scroll-cue" href="#about" aria-label="소개로 이동">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </a>
   </section>
 
-  <div class="ground">
-    <section class="section reveal" id="about">
+  <section class="section about reveal" id="about">
+    <div class="about-text">
       <h2>소개</h2>
-      <p>저희는 게임이 꿈과 같아야 한다고 믿습니다. 상상력에 한계가 없고
-        누구나 환영받는 곳 말입니다.</p>
-      <p>이 믿음이 저희가 만드는 게임을 이끕니다. 쉽게 시작할 수 있고,
-        평범한 하루에 작은 즐거움을 더해 주는 캐주얼 게임입니다.</p>
-      <p>Google Play와 App Store에서 저희 게임을 만나 보세요.</p>
+        <p>저희는 게임이 꿈과 같아야 한다고 믿습니다. 상상력에 한계가 없고 누구나 환영받는 곳 말입니다.</p>
+        <p>이 믿음이 저희가 만드는 게임을 이끕니다. 쉽게 시작할 수 있고, 평범한 하루에 작은 즐거움을 더해 주는 캐주얼 게임입니다.</p>
+        <p>Google Play와 App Store에서 저희 게임을 만나 보세요.</p>
       <p class="store-links">
         <a class="pill-button" href="https://play.google.com/store/apps/dev?id=8315990419131037294"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a>
         <a class="pill-button" href="https://apps.apple.com/developer/id1828853316"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a>
       </p>
-    </section>
+    </div>
+    <div class="about-art" aria-hidden="true">
+      <img class="hero-logo" src="/assets/dreamillow.png" alt="" width="512" height="512">
+    </div>
+  </section>
 
-    <section class="section reveal" id="contact">
-      <h2>문의</h2>
-      <p>저희 게임이나 이 사이트에 대해 궁금한 점이 있으신가요? 편하게 연락해 주세요.</p>
-      <p><a class="pill-button" href="mailto:dreamillowgames@gmail.com">문의하기</a></p>
-    </section>
-  </div>
+  <section class="section games" id="games">
+    <h2>게임</h2>
+    <p class="section-sub">누구나 즐길 수 있는 캐주얼 게임을 Google Play와 App Store에서 만나 보세요.</p>
+    <div class="game-grid">
+      <article class="game-card reveal" data-slug="paperhero" data-art="/assets/games/paperhero.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/paperhero-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/paperhero-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/paperhero-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/paperhero-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">RPG</p>
+        <h3>Paper Hero: Idle RPG</h3>
+        <p class="game-tagline">종이 영웅들의 방치형 RPG</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6836172729"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.paperhero"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="bigtopsmash" data-art="/assets/games/bigtopsmash.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/bigtopsmash-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/bigtopsmash-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">캐주얼</p>
+        <h3>Big Top Smash</h3>
+        <p class="game-tagline">서커스 대포 물리 퍼즐</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6827017604"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.bigtopsmash"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="blockaway" data-art="/assets/games/blockaway.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/blockaway-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/blockaway-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">퍼즐</p>
+        <h3>Block Away: Collect &amp; Match</h3>
+        <p class="game-tagline">구멍을 밀어 블록을 모으는 퍼즐</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6820032912"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.blockaway"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="arrowout" data-art="/assets/games/arrowout.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/arrowout-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/arrowout-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/arrowout-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/arrowout-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">퍼즐</p>
+        <h3>Arrow Out: Escape Puzzle</h3>
+        <p class="game-tagline">화살표를 하나씩 빼내는 탈출 퍼즐</p>
+        <p class="store-badges"><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.arrowout"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="mahjongtile" data-art="/assets/games/mahjongtile.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/mahjongtile-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/mahjongtile-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">퍼즐</p>
+        <h3>Mahjong Tile: Triple Match</h3>
+        <p class="game-tagline">세 개씩 맞춰 없애는 타일 매치</p>
+        <p class="store-badges"><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.mahjongtile"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="sudoku" data-art="/assets/games/sudoku.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/sudoku-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/sudoku-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/sudoku-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/sudoku-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">퍼즐</p>
+        <h3>Dreamillow Sudoku</h3>
+        <p class="game-tagline">매일 즐기는 클래식 숫자 퍼즐</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6764271135"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.sudoku"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="klondike" data-art="/assets/games/klondike.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/klondike-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/klondike-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/klondike-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/klondike-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">카드</p>
+        <h3>Klondike Solitaire: Classic</h3>
+        <p class="game-tagline">클래식 클론다이크 카드 게임</p>
+        <p class="store-badges"><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.klondike"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="mahjongk" data-art="/assets/games/mahjongk.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/mahjongk-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/mahjongk-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">퍼즐</p>
+        <h3>Mahjong - K</h3>
+        <p class="game-tagline">한국 전통의 아름다움을 담은 마작</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6754126278"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.mahjongk"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="infinitesteps" data-art="/assets/games/infinitesteps.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/infinitesteps-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/infinitesteps-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/infinitesteps-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/infinitesteps-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">캐주얼</p>
+        <h3>Infinite Steps</h3>
+        <p class="game-tagline">탭해서 걷고, 방향을 바꾸세요!</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6752404931"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.infinitesteps"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="blockpuzzle" data-art="/assets/games/blockpuzzle.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/blockpuzzle-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockpuzzle-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockpuzzle-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/blockpuzzle-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">퍼즐</p>
+        <h3>Block Puzzle: Classic!</h3>
+        <p class="game-tagline">손을 놓을 수 없는 블록 퍼즐</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6749274508"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="spider" data-art="/assets/games/spider.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/spider-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/spider-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/spider-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/spider-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">카드</p>
+        <h3>Spider Solitaire: Classic</h3>
+        <p class="game-tagline">1·2·4 무늬로 즐기는 카드 게임</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6749131284"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>App Store에서</small>다운로드</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.spider"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>다운로드하기</small>Google Play</span></a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section contact reveal" id="contact">
+    <h2>문의</h2>
+    <p>저희 게임이나 이 사이트에 대해 궁금한 점이 있으신가요? 편하게 연락해 주세요.</p>
+    <p><a class="pill-button" href="mailto:dreamillowgames@gmail.com">문의하기</a></p>
+  </section>
 </main>
 
 <footer class="footer">
@@ -93,6 +189,23 @@
   </nav>
 </footer>
 
+<nav class="quick-menu" aria-label="바로가기">
+  <a href="https://play.google.com/store/apps/dev?id=8315990419131037294" aria-label="Google Play"><svg class="quick-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg></a>
+  <a href="https://apps.apple.com/developer/id1828853316" aria-label="App Store"><svg class="quick-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></a>
+  <a href="#games" aria-label="게임"><svg class="quick-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10a5 5 0 0 1 0 10c-1.6 0-2.4-1-3.2-2h-3.6c-.8 1-1.6 2-3.2 2a5 5 0 0 1 0-10zm1 3v2H6v2h2v2h2v-2h2v-2h-2v-2zm7.5 1a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm2.5-1.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+  <a href="#top" aria-label="맨 위로"><svg class="quick-icon stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</nav>
+
+<button type="button" class="view-switch" data-to-classic="기존 페이지" data-to-village="마을 보기" hidden>기존 페이지</button>
+<div class="village-loader" role="status" hidden>
+  <div class="card"><img src="/assets/dreamillow.png" alt="" width="96" height="96"><p>마을을 짓는 중</p><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+</div>
+<button type="button" class="village-back" hidden>&larr; 마을로 돌아가기</button>
+<p class="village-hint" hidden>드래그해서 마을을 둘러보고, 표지판을 눌러 가까이 읽어 보세요</p>
+
 <script src="/assets/main.js"></script>
+<script src="/assets/home.js" defer></script>
+<script type="importmap">{ "imports": { "three": "/assets/vendor/three.module.min.js", "papercraft/": "/assets/papercraft/" } }</script>
+<script type="module" src="/assets/village/boot.js"></script>
 </body>
 </html>

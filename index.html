@@ -5,16 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dreamillow</title>
 <meta name="description" content="Dreamillow is an independent game studio making casual games where imagination has no limits and everyone is welcome.">
-<meta name="theme-color" content="#140d1e">
+<meta name="theme-color" content="#fbf7f0">
 <link rel="icon" href="/assets/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/dreamillow.png">
 <link rel="preload" href="/assets/fonts/quicksand-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/village.css" id="village-css">
+<script src="/assets/view.js"></script>
 <link rel="alternate" hreflang="en" href="https://dreamillow.github.io/">
 <link rel="alternate" hreflang="ko" href="https://dreamillow.github.io/ko/">
 <link rel="alternate" hreflang="x-default" href="https://dreamillow.github.io/">
 </head>
-<body>
+<body class="home village">
 
 <header class="nav">
   <a class="wordmark" href="/index.html">
@@ -23,66 +26,161 @@
   </a>
   <nav aria-label="Main">
     <a href="#about">About</a>
+    <a href="#games">Games</a>
     <a href="#contact">Contact</a>
     <a href="/ko/index.html" hreflang="ko" lang="ko">한국어</a>
   </nav>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="sky" aria-hidden="true"></div>
-
-    <div class="dunes" aria-hidden="true">
-      <div class="dune dune-far" data-speed="0.10">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
-          <path d="M0,168 C220,104 470,198 716,166 C962,134 1206,64 1440,118 L1440,320 L0,320 Z"/>
-        </svg>
-      </div>
-      <div class="dune dune-mid" data-speed="0.20">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
-          <path d="M0,224 C186,172 424,252 664,222 C904,192 1148,142 1440,192 L1440,320 L0,320 Z"/>
-        </svg>
-      </div>
-      <div class="dune dune-near" data-speed="0.34">
-        <svg viewBox="0 0 1440 320" preserveAspectRatio="none" focusable="false">
-          <path d="M0,272 C204,242 402,292 702,266 C1002,240 1222,276 1440,252 L1440,320 L0,320 Z"/>
-        </svg>
-      </div>
+  <section class="hero" id="top">
+    <div class="carousel" aria-roledescription="carousel" aria-label="Featured games">
+      <ul class="slides">
+      <li class="slide" id="slide-paperhero">
+        <img class="slide-bg" src="/assets/games/store/paperhero-1.webp" alt="" width="222" height="480">
+        <div class="slide-shots"><img src="/assets/games/store/paperhero-1.webp" alt="" width="222" height="480"><img src="/assets/games/store/paperhero-2.webp" alt="" width="222" height="480"><img src="/assets/games/store/paperhero-3.webp" alt="" width="222" height="480"><img src="/assets/games/store/paperhero-4.webp" alt="" width="222" height="480"></div>
+        <p class="slide-caption"><img src="/assets/games/store/paperhero-icon.png" alt="" width="48" height="48"><span>Paper Hero: Idle RPG</span></p>
+      </li>
+      <li class="slide" id="slide-bigtopsmash">
+        <img class="slide-bg" src="/assets/games/store/bigtopsmash-1.webp" alt="" width="222" height="480" loading="lazy">
+        <div class="slide-shots"><img src="/assets/games/store/bigtopsmash-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-3.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-4.webp" alt="" width="222" height="480" loading="lazy"></div>
+        <p class="slide-caption"><img src="/assets/games/store/bigtopsmash-icon.png" alt="" width="48" height="48"><span>Big Top Smash</span></p>
+      </li>
+      <li class="slide" id="slide-blockaway">
+        <img class="slide-bg" src="/assets/games/store/blockaway-1.webp" alt="" width="222" height="480" loading="lazy">
+        <div class="slide-shots"><img src="/assets/games/store/blockaway-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-3.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-4.webp" alt="" width="222" height="480" loading="lazy"></div>
+        <p class="slide-caption"><img src="/assets/games/store/blockaway-icon.png" alt="" width="48" height="48"><span>Block Away: Collect &amp; Match</span></p>
+      </li>
+      <li class="slide" id="slide-mahjongtile">
+        <img class="slide-bg" src="/assets/games/store/mahjongtile-1.webp" alt="" width="222" height="480" loading="lazy">
+        <div class="slide-shots"><img src="/assets/games/store/mahjongtile-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-3.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-4.webp" alt="" width="222" height="480" loading="lazy"></div>
+        <p class="slide-caption"><img src="/assets/games/store/mahjongtile-icon.png" alt="" width="48" height="48"><span>Mahjong Tile: Triple Match</span></p>
+      </li>
+      <li class="slide" id="slide-mahjongk">
+        <img class="slide-bg" src="/assets/games/store/mahjongk-1.webp" alt="" width="222" height="480" loading="lazy">
+        <div class="slide-shots"><img src="/assets/games/store/mahjongk-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-3.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-4.webp" alt="" width="222" height="480" loading="lazy"></div>
+        <p class="slide-caption"><img src="/assets/games/store/mahjongk-icon.png" alt="" width="48" height="48"><span>Mahjong - K</span></p>
+      </li>
+      </ul>
+      <button type="button" class="carousel-arrow prev" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="carousel-arrow next" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="dots"><button type="button" class="dot" aria-label="Paper Hero: Idle RPG Show" data-index="0"></button><button type="button" class="dot" aria-label="Big Top Smash Show" data-index="1"></button><button type="button" class="dot" aria-label="Block Away: Collect &amp; Match Show" data-index="2"></button><button type="button" class="dot" aria-label="Mahjong Tile: Triple Match Show" data-index="3"></button><button type="button" class="dot" aria-label="Mahjong - K Show" data-index="4"></button></div>
     </div>
-
+    <p class="store-badges hero-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/developer/id1828853316"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/dev?id=8315990419131037294"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
     <div class="hero-inner">
-      <h1><img class="hero-logo" src="/assets/dreamillow.png" alt="Dreamillow" width="512" height="512"></h1>
       <p class="tagline">An independent game studio</p>
+      <h1>Games that feel like a dream</h1>
+      <p class="hero-intro">Dreamillow is an independent game studio making casual games where imagination has no limits and everyone is welcome.</p>
     </div>
-
-    <a class="scroll-cue" href="#about" aria-label="Scroll to About">
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </a>
   </section>
 
-  <div class="ground">
-    <section class="section reveal" id="about">
+  <section class="section about reveal" id="about">
+    <div class="about-text">
       <h2>About</h2>
-      <p>We believe a game should feel like a dream &mdash; a place where imagination
-        has no limits and everyone is welcome.</p>
-      <p>That belief shapes what we make: casual games that are simple to pick up
-        and bring a little joy to an ordinary day.</p>
-      <p>Find our games on Google Play and the App Store.</p>
+        <p>We believe a game should feel like a dream &mdash; a place where imagination
+          has no limits and everyone is welcome.</p>
+        <p>That belief shapes what we make: casual games that are simple to pick up
+          and bring a little joy to an ordinary day.</p>
+        <p>Find our games on Google Play and the App Store.</p>
       <p class="store-links">
         <a class="pill-button" href="https://play.google.com/store/apps/dev?id=8315990419131037294"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a>
         <a class="pill-button" href="https://apps.apple.com/developer/id1828853316"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a>
       </p>
-    </section>
+    </div>
+    <div class="about-art" aria-hidden="true">
+      <img class="hero-logo" src="/assets/dreamillow.png" alt="" width="512" height="512">
+    </div>
+  </section>
 
-    <section class="section reveal" id="contact">
-      <h2>Contact</h2>
-      <p>Questions about our games, or about this site? We would like to hear from you.</p>
-      <p><a class="pill-button" href="mailto:dreamillowgames@gmail.com">Contact us</a></p>
-    </section>
-  </div>
+  <section class="section games" id="games">
+    <h2>Games</h2>
+    <p class="section-sub">Casual games for everyone, on Google Play and the App Store.</p>
+    <div class="game-grid">
+      <article class="game-card reveal" data-slug="paperhero" data-art="/assets/games/paperhero.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/paperhero-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/paperhero-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/paperhero-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/paperhero-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">RPG</p>
+        <h3>Paper Hero: Idle RPG</h3>
+        <p class="game-tagline">Idle RPG with paper heroes</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6836172729"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.paperhero"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="bigtopsmash" data-art="/assets/games/bigtopsmash.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/bigtopsmash-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/bigtopsmash-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/bigtopsmash-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Casual</p>
+        <h3>Big Top Smash</h3>
+        <p class="game-tagline">Circus cannon physics puzzle</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6827017604"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.bigtopsmash"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="blockaway" data-art="/assets/games/blockaway.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/blockaway-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockaway-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/blockaway-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Puzzle</p>
+        <h3>Block Away: Collect &amp; Match</h3>
+        <p class="game-tagline">Slide holes, drop & clear</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6820032912"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.blockaway"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="arrowout" data-art="/assets/games/arrowout.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/arrowout-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/arrowout-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/arrowout-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/arrowout-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Puzzle</p>
+        <h3>Arrow Out: Escape Puzzle</h3>
+        <p class="game-tagline">Clear the board, one arrow at a time</p>
+        <p class="store-badges"><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.arrowout"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="mahjongtile" data-art="/assets/games/mahjongtile.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/mahjongtile-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongtile-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/mahjongtile-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Puzzle</p>
+        <h3>Mahjong Tile: Triple Match</h3>
+        <p class="game-tagline">Match three tiles to clear</p>
+        <p class="store-badges"><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.mahjongtile"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="sudoku" data-art="/assets/games/sudoku.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/sudoku-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/sudoku-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/sudoku-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/sudoku-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Puzzle</p>
+        <h3>Dreamillow Sudoku</h3>
+        <p class="game-tagline">Daily classic number puzzle</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6764271135"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.sudoku"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="klondike" data-art="/assets/games/klondike.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/klondike-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/klondike-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/klondike-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/klondike-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Card</p>
+        <h3>Klondike Solitaire: Classic</h3>
+        <p class="game-tagline">The classic patience card game</p>
+        <p class="store-badges"><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.klondike"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="mahjongk" data-art="/assets/games/mahjongk.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/mahjongk-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/mahjongk-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/mahjongk-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Puzzle</p>
+        <h3>Mahjong - K</h3>
+        <p class="game-tagline">Beauty of Korean tradition</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6754126278"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.mahjongk"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="infinitesteps" data-art="/assets/games/infinitesteps.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/infinitesteps-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/infinitesteps-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/infinitesteps-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/infinitesteps-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Casual</p>
+        <h3>Infinite Steps</h3>
+        <p class="game-tagline">Tap to move and turn!</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6752404931"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.infinitesteps"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="blockpuzzle" data-art="/assets/games/blockpuzzle.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/blockpuzzle-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockpuzzle-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/blockpuzzle-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/blockpuzzle-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Puzzle</p>
+        <h3>Block Puzzle: Classic!</h3>
+        <p class="game-tagline">Addictive block puzzle game</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6749274508"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a></p>
+      </article>
+      <article class="game-card reveal" data-slug="spider" data-art="/assets/games/spider.svg">
+        <div class="game-visual"><div class="game-shots"><img src="/assets/games/store/spider-1.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/spider-2.webp" alt="" width="222" height="480" loading="lazy"><img src="/assets/games/store/spider-3.webp" alt="" width="222" height="480" loading="lazy"></div><img class="game-icon" src="/assets/games/store/spider-icon.png" alt="" width="256" height="256" loading="lazy"></div>
+        <p class="game-genre">Card</p>
+        <h3>Spider Solitaire: Classic</h3>
+        <p class="game-tagline">A fun card game with 1, 2 or 4 suits</p>
+        <p class="store-badges"><a class="store-badge" data-store="apple" href="https://apps.apple.com/app/id6749131284"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a><a class="store-badge" data-store="play" href="https://play.google.com/store/apps/details?id=com.dreamillow.spider"><svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg><span><small>GET IT ON</small>Google Play</span></a></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section contact reveal" id="contact">
+    <h2>Contact</h2>
+    <p>Questions about our games, or about this site? We would like to hear from you.</p>
+    <p><a class="pill-button" href="mailto:dreamillowgames@gmail.com">Contact us</a></p>
+  </section>
 </main>
 
 <footer class="footer">
@@ -93,6 +191,23 @@
   </nav>
 </footer>
 
+<nav class="quick-menu" aria-label="Quick links">
+  <a href="https://play.google.com/store/apps/dev?id=8315990419131037294" aria-label="Google Play"><svg class="quick-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg></a>
+  <a href="https://apps.apple.com/developer/id1828853316" aria-label="App Store"><svg class="quick-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg></a>
+  <a href="#games" aria-label="Games"><svg class="quick-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 7h10a5 5 0 0 1 0 10c-1.6 0-2.4-1-3.2-2h-3.6c-.8 1-1.6 2-3.2 2a5 5 0 0 1 0-10zm1 3v2H6v2h2v2h2v-2h2v-2h-2v-2zm7.5 1a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zm2.5-1.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+  <a href="#top" aria-label="Back to top"><svg class="quick-icon stroke" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+</nav>
+
+<button type="button" class="view-switch" data-to-classic="Classic page" data-to-village="Village view" hidden>Classic page</button>
+<div class="village-loader" role="status" hidden>
+  <div class="card"><img src="/assets/dreamillow.png" alt="" width="96" height="96"><p>Building the village</p><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>
+</div>
+<button type="button" class="village-back" hidden>&larr; Back to the village</button>
+<p class="village-hint" hidden>Drag to fly over the village &middot; click a sign to read it</p>
+
 <script src="/assets/main.js"></script>
+<script src="/assets/home.js" defer></script>
+<script type="importmap">{ "imports": { "three": "/assets/vendor/three.module.min.js", "papercraft/": "/assets/papercraft/" } }</script>
+<script type="module" src="/assets/village/boot.js"></script>
 </body>
 </html>
