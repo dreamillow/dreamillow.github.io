@@ -12,16 +12,17 @@ TEMPLATE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} &mdash; Dreamillow</title>
-<meta name="theme-color" content="#140d1e">
+<meta name="theme-color" content="#fbf7f0">
 <link rel="icon" href="/assets/icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/dreamillow.png">
 <link rel="preload" href="/assets/fonts/quicksand-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/home.css">
 <link rel="alternate" hreflang="en" href="https://dreamillow.github.io/{page}">
 <link rel="alternate" hreflang="ko" href="https://dreamillow.github.io/ko/{page}">
 <link rel="alternate" hreflang="x-default" href="https://dreamillow.github.io/{page}">
 </head>
-<body>
+<body class="home page">
 
 <header class="nav">
   <a class="wordmark" href="/index.html">
@@ -30,6 +31,7 @@ TEMPLATE = """<!DOCTYPE html>
   </a>
   <nav aria-label="Main">
     <a href="/index.html#about">About</a>
+    <a href="/index.html#games">Games</a>
     <a href="/index.html#contact">Contact</a>
     <a href="/ko/{page}" hreflang="ko" lang="ko">한국어</a>
   </nav>
@@ -47,6 +49,7 @@ TEMPLATE = """<!DOCTYPE html>
   </nav>
 </footer>
 
+<script src="/assets/home.js" defer></script>
 </body>
 </html>
 """
