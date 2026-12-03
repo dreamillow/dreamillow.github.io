@@ -163,6 +163,11 @@ def check_live(local, errors):
         errors.append(f"{LIVE_URL} differs from the local app-ads.txt (not deployed yet?)")
 
 
+def fail(error):
+    # escaped to ASCII: a stray BOM or other non-ASCII byte must still print on a console that cannot show it (cp949)
+    print(f"FAIL: {error}".encode("ascii", "backslashreplace").decode("ascii"))
+
+
 def main(argv):
     errors = []
     sources = load_sources(errors)
@@ -170,7 +175,7 @@ def main(argv):
     if "--write" in argv:
         if errors:
             for error in errors:
-                print(f"FAIL: {error}")
+                fail(error)
             return 1
         TARGET.write_bytes(("\n".join(build(sources)) + "\n").encode("ascii"))
         print(f"wrote {TARGET.name}")
@@ -184,7 +189,7 @@ def main(argv):
         check_live(TARGET.read_bytes(), errors)
 
     for error in errors:
-        print(f"FAIL: {error}")
+        fail(error)
     if errors:
         return 1
     direct = sum(1 for line in lines if parse(line)[2] == "DIRECT")

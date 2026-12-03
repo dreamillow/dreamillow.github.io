@@ -1,0 +1,4 @@
+# app-ads.txt and the network lists it is generated from are checked byte for byte
+# (pinned sha256, LF only): keep them LF in every checkout, whatever core.autocrlf says.
+app-ads.txt               text eol=lf
+tools/app_ads_sources/*   text eol=lf
