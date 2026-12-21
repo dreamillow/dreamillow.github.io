@@ -1,5 +1,6 @@
 ironsrc.com, 631887, DIRECT
 liftoff.ai, 6aab47ebadbd10019b9a09cd, DIRECT, c107d686becd2d77
+vungle.com, 6aab47ebadbd10019b9a09cd, DIRECT, c107d686becd2d77
 google.com, pub-8558658162311217, DIRECT, f08c47fec0942fa0
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
