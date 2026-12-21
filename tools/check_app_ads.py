@@ -30,14 +30,14 @@ LIVE_URL = "https://dreamillow.github.io/app-ads.txt"
 
 # Pinned so an accidental edit of a snapshot fails the check.
 SOURCE_SHA256 = {
-    "base.txt": "f0ac04c8b3e5b9da8865fd6003c84a18c1855a25e8fa57cc1ccfc42a5cf2d3b8",
+    "base.txt": "5d2946e0a3e239a82080c7fd382d338f51bbd5552ad4b5f3e9ce2b8d844ad4ef",
     "unity.txt": "b1090ee87122daa180bf6a810bf61afcd6e744d31a6e1d4586405a9c62f12304",
 }
 
 # Our own accounts. Each value is confirmed in that network's dashboard.
 EXPECTED_DIRECT = {
     "ironsrc.com, 631887, DIRECT",                                     # LevelPlay
-    "vungle.com, 6aab47ebadbd10019b9a09cd, DIRECT, c107d686becd2d77",  # Liftoff Monetize
+    "liftoff.ai, 6aab47ebadbd10019b9a09cd, DIRECT, c107d686becd2d77",  # Liftoff Monetize (was vungle.com until 2026-12-21)
     "google.com, pub-8558658162311217, DIRECT, f08c47fec0942fa0",      # AdMob publisher ID
     "unity.com, 2144453, DIRECT, 96cabb5fbdde37a7",                    # Unity developer ID
 }
