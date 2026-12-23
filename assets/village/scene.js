@@ -719,7 +719,7 @@ function scene() {
   {
     // the game signs in rows across the lane: four to a row, the lane running down the middle between them
     const roofs = [C.roofA, C.roofTeal, C.roofPlum, C.roofC, C.roofB];
-    const ROWS = [-50, -63.5, -77], COLS = [-15, -6.8, 6.8, 15];
+    const ROWS = [-50, -59, -68, -77], COLS = [-15, -6.8, 6.8, 15];
     const slots = ROWS.flatMap((z) => COLS.map((dx) => [lp(z) + dx, z]));
     // with fewer games than slots, the last row keeps its middle pair
     const order = slots.map((_, k) => k).sort((a, b) => (Math.floor(a / 4) - Math.floor(b / 4)) || (Math.abs((a % 4) - 1.5) - Math.abs((b % 4) - 1.5)));
@@ -811,7 +811,7 @@ function scene() {
     mark(x - 1, z + 6.5, 2.4); mark(x + 4.3, z + 3, 1.8);
   }
   // cottages: the artisans' homes, scattered along the lane
-  const COTTAGES = [[-16, 4, C.roofB, 0.3], [16, 6, C.roofC, -0.4], [22, -18, C.roofPlum, -0.25], [-27, -12, C.roofA, 0.45], [3, -34.5, C.roofTeal, -0.1], [-14, -50, C.roofA, 0.2], [27, -36, C.roofC, -0.5], [-12, -70, C.roofB, 0.1], [28, -74, C.roofA, -0.3], [-30, -28, C.roofC, 0.5], [12, 18, C.roofPlum, -0.2], [-12, 20, C.roofTeal, 0.25]];
+  const COTTAGES = [[-16, 4, C.roofB, 0.3], [16, 6, C.roofC, -0.4], [22, -18, C.roofPlum, -0.25], [-27, -12, C.roofA, 0.45], [3, -34.5, C.roofTeal, -0.1], [-32, -52, C.roofA, 0.2], [27, -36, C.roofC, -0.5], [-32, -72, C.roofB, 0.1], [28, -74, C.roofA, -0.3], [-30, -28, C.roofC, 0.5], [12, 18, C.roofPlum, -0.2], [-12, 20, C.roofTeal, 0.25]];
   COTTAGES.forEach(([x, z, roof, yaw], i) => {
     if (!free(x, z, 1.2)) return;
     house(x, z, { w: between(4.2, 5), d: between(3.4, 3.9), wallH: between(3.1, 3.5), roofH: between(2.3, 2.7), roof, yaw, seed: 100 + i * 9,

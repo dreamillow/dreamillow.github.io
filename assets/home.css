@@ -75,6 +75,9 @@ body.home .hero {
 .slide-bg { position: absolute; inset: -40px; width: calc(100% + 80px); height: calc(100% + 80px); object-fit: cover; filter: blur(28px) saturate(1.2) brightness(0.8); }
 .slide-shots { position: absolute; inset: 1.4rem 1.4rem 4.4rem; display: flex; justify-content: center; gap: 1rem; }
 .slide-shots img { height: 100%; width: auto; aspect-ratio: 222 / 480; object-fit: cover; border-radius: 16px; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, 0.6); }
+/* a landscape game: its shots stacked instead of side by side */
+.slide-shots.wide { flex-direction: column; align-items: center; }
+.slide-shots.wide img { height: calc(50% - 0.5rem); max-width: 100%; aspect-ratio: 640 / 294; }
 .slide-caption { position: absolute; left: 1.5rem; bottom: 1.2rem; margin: 0; display: flex; align-items: center; gap: 0.6rem; }
 .slide-caption img { width: 44px; height: 44px; border-radius: 11px; box-shadow: 0 6px 14px -8px rgba(0, 0, 0, 0.5); }
 .slide-caption span {
@@ -226,6 +229,8 @@ body.home .games h2::after { content: ""; display: block; width: 64px; height: 6
 .game-visual { position: relative; width: 100%; aspect-ratio: 16 / 10; margin-bottom: 1.6rem; }
 .game-shots { position: absolute; inset: 0; display: flex; justify-content: center; gap: 0.5rem; padding: 0.8rem; border-radius: 20px; background: var(--band); overflow: hidden; }
 .game-shots img { height: 100%; width: auto; aspect-ratio: 222 / 480; object-fit: cover; border-radius: 10px; box-shadow: 0 8px 16px -10px rgba(74, 44, 34, 0.5); }
+.game-shots.wide { flex-direction: column; align-items: center; padding-bottom: 2rem; }
+.game-shots.wide img { height: calc(50% - 0.25rem); max-width: 100%; aspect-ratio: 640 / 294; }
 .game-icon { position: absolute; left: 50%; bottom: -1.6rem; width: 68px; height: 68px; transform: translateX(-50%); border-radius: 17px; border: 3px solid var(--card); box-shadow: 0 8px 18px -8px rgba(74, 44, 34, 0.5); background: var(--card); }
 body.home .game-genre {
   margin: 1.1rem 0 0;
@@ -281,6 +286,8 @@ body.home .footer a { color: var(--soft); }
   .slide-caption { left: 0.9rem; bottom: 2.6rem; }
   .slide-shots { inset: 1rem 1rem 5.6rem; gap: 0.5rem; }
   .slide-shots img:nth-child(n+3) { display: none; }
+  .slide-shots.wide { justify-content: center; }
+  .slide-shots.wide img { height: auto; width: 100%; }
   .slide-caption img { width: 34px; height: 34px; }
   .slide-caption span { font-size: 0.82rem; }
   .carousel .dots { bottom: 0.9rem; }

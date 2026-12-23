@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8382e"/><stop offset="1" stop-color="#f0a868"/></linearGradient>
+<filter id="s" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#3a2216" flood-opacity="0.28"/></filter>
+<filter id="t" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#3a2216" flood-opacity="0.25"/></filter>
+</defs>
+<rect width="640" height="360" fill="url(#bg)"/>
+<g filter="url(#s)"><path d="M90,300 L320,272 L550,300 L550,318 L320,292 L90,318Z" fill="#8a2a24"/><path d="M100,296 L320,268 L320,150 L100,178Z" fill="#fbf1dc"/><path d="M540,296 L320,268 L320,150 L540,178Z" fill="#f3e4c4"/></g>
+<g filter="url(#s)"><rect x="276" y="150" width="88" height="80" fill="#f6efe2"/><rect x="262" y="118" width="26" height="112" fill="#ece0c8"/><rect x="352" y="118" width="26" height="112" fill="#ece0c8"/><path d="M258,120 L275,88 L292,120Z" fill="#d9483b"/><path d="M348,120 L365,88 L382,120Z" fill="#d9483b"/><path d="M290,150 L320,104 L350,150Z" fill="#d9483b"/><path d="M306,230 L306,200 C306,186 334,186 334,200 L334,230Z" fill="#7a4a2e"/><rect x="319" y="70" width="3" height="36" fill="#6e4329"/><path d="M322,70 L344,78 L322,86Z" fill="#f2c14e"/></g>
+<g filter="url(#t)" fill="#2c2340"><ellipse cx="150" cy="248" rx="30" ry="18"/><ellipse cx="200" cy="262" rx="22" ry="14"/><ellipse cx="470" cy="250" rx="28" ry="17"/></g>
+<g fill="#ffffff"><circle cx="142" cy="244" r="5"/><circle cx="158" cy="244" r="5"/><circle cx="194" cy="259" r="4"/><circle cx="206" cy="259" r="4"/><circle cx="462" cy="246" r="5"/><circle cx="478" cy="246" r="5"/></g>
+<g fill="#2c2340"><circle cx="143" cy="245" r="2.4"/><circle cx="159" cy="245" r="2.4"/><circle cx="195" cy="260" r="2"/><circle cx="207" cy="260" r="2"/><circle cx="463" cy="247" r="2.4"/><circle cx="479" cy="247" r="2.4"/></g>
+<g filter="url(#t)"><path d="M400,150 L470,214" stroke="#8a5a34" stroke-width="5" stroke-linecap="round"/><path d="M394,144 L410,148 L404,160Z" fill="#c7cbd1"/><path d="M466,206 L480,206 L476,220 L462,218Z" fill="#5f7a3e"/></g>
+<circle cx="100" cy="70" r="22" fill="#fff4d6" opacity="0.85"/><g fill="#fff4d6"><ellipse cx="520" cy="70" rx="40" ry="14"/><ellipse cx="545" cy="62" rx="22" ry="12"/></g>
+</svg>
